@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "pixy_finisher",
+  "version": "${version}",
+  "name": "Pixy Deadly Finisher",
+  "description": "A cinematic, server-authoritative multiplayer finisher: target a player, walk up, grab, punch, launch and knock them out with purple energy effects.",
+  "authors": ["Pixy"],
+  "license": "MIT",
+  "icon": "assets/pixy_finisher/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixy.finisher.PixyFinisher"],
+    "client": ["com.pixy.finisher.client.PixyFinisherClient"]
+  },
+  "mixins": [
+    { "config": "pixy_finisher.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
